@@ -33,7 +33,7 @@ const faqs = [
   },
   {
     q: "What topics are accepted for abstract submission?",
-    a: "Abstracts are invited on digital economy strategy, blockchain infrastructure, fintech, digital payments, DeFi, tokenization, Web3 products, digital identity, cybersecurity, governance, compliance, regulation, and related interdisciplinary themes.",
+    a: "Abstracts are invited on assessment design, psychometrics, evaluation methodologies, learning analytics, educational policy, equity in testing, remote assessment, digital exam delivery, and related interdisciplinary themes.",
   },
 ];
 

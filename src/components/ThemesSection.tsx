@@ -5,71 +5,71 @@ import { Cpu, Building2, Monitor, ChevronRight, Landmark, ShieldCheck, Wallet, N
 const tracks = [
   {
     icon: Building2,
-    title: "Digital Economy Strategy, Platforms & Innovation Policy",
-    desc: "Platform ecosystems, digital trade, market redesign, and policy for inclusive growth.",
+    title: "Assessment Design, Validity & Reliability",
+    desc: "Measurement frameworks, test design, validity evidence, and reliability analysis for rigorous assessment.",
     color: "#1A56DB",
     gradient: "from-blue-600 to-indigo-600",
   },
   {
     icon: Network,
-    title: "Blockchain Infrastructure, Consensus & Interoperability",
-    desc: "Core protocol design, scalability, cross-chain communication, and trusted architecture.",
+    title: "Learning Analytics & Educational Data Science",
+    desc: "Data-driven assessment, adaptive learning analytics, dashboards, and measurement-informed decision making.",
     color: "#7C3AED",
     gradient: "from-violet-500 to-purple-600",
   },
   {
     icon: Wallet,
-    title: "Fintech, Digital Payments & Cashless Ecosystems",
-    desc: "Payment rails, wallets, CBDCs, remittances, and digital financial inclusion.",
+    title: "Evaluation Methodologies & Feedback Systems",
+    desc: "Formative and summative evaluation, classroom assessment, rubrics, feedback design, and performance measurement.",
     color: "#DC2626",
     gradient: "from-red-500 to-rose-500",
   },
   {
     icon: Landmark,
-    title: "Decentralized Finance, Tokenization & Digital Assets",
-    desc: "Stablecoins, on-chain markets, tokenized finance, and new models of digital value exchange.",
+    title: "Policy, Accreditation & Quality Assurance",
+    desc: "Assessment policy, accreditation standards, accountability, equity, and quality assurance in education.",
     color: "#0891B2",
     gradient: "from-cyan-500 to-teal-500",
   },
   {
     icon: Monitor,
-    title: "Smart Contracts, DApps & Web3 Product Design",
-    desc: "Application-layer innovation for decentralized services, user flows, and Web3 adoption.",
+    title: "Digital Assessment, E-Testing & Remote Evaluation",
+    desc: "Online exam delivery, remote proctoring, secure assessment platforms, and digital test administration.",
     color: "#D97706",
     gradient: "from-amber-500 to-orange-500",
   },
   {
     icon: ShieldCheck,
-    title: "Digital Identity, Privacy, Trust & Cybersecurity",
-    desc: "Identity systems, compliance layers, fraud prevention, privacy, and trust-by-design.",
+    title: "Equity, Inclusion & Fairness in Assessment",
+    desc: "Bias mitigation, accessibility, inclusive design, and fairness in evaluation practices.",
     color: "#2563EB",
     gradient: "from-blue-500 to-sky-500",
   },
   {
     icon: Cpu,
-    title: "AI, Data Analytics & Automation for Digital Markets",
-    desc: "Data intelligence, predictive systems, and AI-driven decision making across digital ecosystems.",
+    title: "Psychometrics, Scaling & Item Response Theory",
+    desc: "Testing models, item analysis, scaling techniques, and psychometric innovation for valid assessments.",
     color: "#DB2777",
     gradient: "from-pink-500 to-fuchsia-500",
   },
   {
     icon: LineChart,
-    title: "Blockchain for Trade, Supply Chains & Public Services",
-    desc: "Applied blockchain in logistics, governance, certification, and transparent operations.",
+    title: "Measurement in Learning Outcomes & Competencies",
+    desc: "Competency mapping, performance metrics, standards-based reporting, and outcome measurement.",
     color: "#059669",
     gradient: "from-emerald-500 to-green-600",
   },
   {
     icon: Briefcase,
-    title: "Regulation, Governance, Compliance & Risk in Web3",
-    desc: "Legal frameworks, governance design, reporting, and risk management for responsible adoption.",
+    title: "Teacher Development & Instructional Assessment",
+    desc: "Professional learning, teacher evaluation, instructional feedback, and assessment literacy in practice.",
     color: "#D97706",
     gradient: "from-amber-500 to-orange-500",
   },
   {
     icon: Building2,
-    title: "Entrepreneurship, Business Models & Inclusion",
-    desc: "Startups, platform innovation, economic participation, and emerging digital economy opportunities.",
+    title: "Educational Research, Innovation & Inclusion",
+    desc: "Inclusive assessment research, innovation in pedagogy, and equitable learning experience design,
     color: "#DC2626",
     gradient: "from-red-500 to-rose-500",
   },
@@ -93,7 +93,7 @@ const ThemesSection = () => {
             Key Themes & <span className="text-gradient-blue">Research Tracks</span>
           </h2>
           <p className="text-gray-500 text-base max-w-2xl mx-auto">
-            Explore the ideas shaping digital finance, trusted platforms, tokenized markets, and blockchain-enabled transformation.
+            Explore the ideas shaping modern assessment, measurement innovation, learning analytics, and evaluation practice
           </p>
         </motion.div>
 
@@ -149,7 +149,7 @@ const ThemesSection = () => {
           className="text-center mt-8"
         >
           <p className="text-sm text-gray-400">
-            Interdisciplinary work across the digital economy, fintech, governance, Web3, and blockchain innovation is welcome.{" "}
+            Interdisciplinary work across assessment, evaluation, measurement science, learning analytics, and education policyation policy is welcome.{" "}
             <a href="#registration" className="text-[#1A56DB] font-medium hover:underline">
               Submit your abstract
             </a>

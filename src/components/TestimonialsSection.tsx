@@ -12,9 +12,9 @@ const testimonials = [
     color: "#1A56DB",
   },
   {
-    quote: "As a fintech product researcher, the sessions on digital payments, tokenization, and governance were immediately useful. The certificate and Crossref DOI gave my abstract real academic weight.",
+    quote: "As an education researcher, the sessions on assessment design, psychometrics, and evaluation methods were immediately useful. The certificate and Crossref DOI gave my abstract real academic weight.",
     name: "S. Kowalski",
-    role: "Fintech Research Lead",
+    role: "Education Research Lead",
     country: "Poland",
     initials: "SK",
     color: "#0891B2",

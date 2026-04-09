@@ -42,13 +42,7 @@ const WhyChooseSection = () => {
             <div className="grid grid-cols-[1fr_80px_80px] text-center text-[10px] uppercase tracking-wider font-bold border-b border-gray-100">
               <div className="p-3 text-left text-gray-400 pl-5">Feature</div>
               <div className="p-3 text-gray-300">Others</div>
-              <div className="p-3 text-[#1A56DB] bg-blue-50/50">IC-DEBI</div>
-            </div>
-
-            {features.map((feature, index) => (
-              <motion.div
-                key={index}
-                initial={{ opacity: 0 }}
+              <div className="p-3 text-[#1A56DB] bg-blue-50/50">IC-AEEM</div>
                 animate={inView ? { opacity: 1 } : {}}
                 transition={{ duration: 0.3, delay: 0.3 + index * 0.05 }}
                 className="grid grid-cols-[1fr_80px_80px] text-center border-b border-gray-50 last:border-0 group hover:bg-blue-50/20 transition-colors"
@@ -109,10 +103,10 @@ const WhyChooseSection = () => {
                 href="#registration"
                 className="inline-flex items-center gap-2 px-6 py-3 rounded-xl bg-[#1A56DB] text-white font-semibold text-sm hover:bg-[#1648B5] transition-all shadow-lg"
               >
-                Join IC-DEBI 2026
+                Join IC-AEEM 2026
               </a>
             </motion.div>
-          </div>
+          </div>AEEM
         </div>
       </div>
     </section>

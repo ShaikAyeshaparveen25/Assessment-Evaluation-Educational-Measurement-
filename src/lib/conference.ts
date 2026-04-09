@@ -8,6 +8,7 @@ export const conference = {
   datesCompact: "16-17 April 2026",
   timeDisplay: "08:00 AM - 12:00 PM IST",
   locationDisplay: "Online",
+  startDate: "2026-04-16T08:00:00+05:30",
   whatsappUrl: `https://wa.me/918977760443?text=${encodeURIComponent(whatsappMessage)}`,
   registrationSubjectPrefix: "New IC-AEEM 2026 Registration",
   registrationFromName: "IC-AEEM 2026 Registration",

@@ -7,16 +7,18 @@ import { conference } from "@/lib/conference";
 const HERO_BG = "https://images.unsplash.com/photo-1522202176988-66273c2fd55f?auto=format&fit=crop&w=3840&q=95";
 
 const CountdownTimer = () => {
-  const [time, setTime] = useState({ hours: 0, minutes: 0, seconds: 0 });
+  const [time, setTime] = useState({ days: 0, hours: 0, minutes: 0, seconds: 0 });
 
   useEffect(() => {
     const tick = () => {
       const now = new Date();
-      const tenMinutes = 10 * 60 * 1000;
-      const diff = tenMinutes - (now.getTime() % tenMinutes);
+      const target = new Date(conference.startDate);
+      let diff = target.getTime() - now.getTime();
+      if (diff < 0) diff = 0;
 
       setTime({
-        hours: Math.floor(diff / 3600000),
+        days: Math.floor(diff / 86400000),
+        hours: Math.floor((diff / 3600000) % 24),
         minutes: Math.floor((diff / 60000) % 60),
         seconds: Math.floor((diff / 1000) % 60),
       });
@@ -29,7 +31,7 @@ const CountdownTimer = () => {
 
   return (
     <div className="flex justify-center gap-2.5 md:gap-4">
-      {(["hours", "minutes", "seconds"] as const).map((unit) => (
+      {(["days", "hours", "minutes", "seconds"] as const).map((unit) => (
         <div
           key={unit}
           className="bg-white/10 backdrop-blur-md rounded-xl p-2.5 sm:p-3 md:p-4 min-w-[56px] sm:min-w-[64px] md:min-w-[80px] text-center border border-white/20"
@@ -144,7 +146,7 @@ const HeroSection = () => {
           transition={{ duration: 0.6, delay: 0.3 }}
           className="mb-6"
         >
-          <p className="text-white/70 text-xs uppercase tracking-widest mb-2 font-medium">Today's offer ends in</p>
+          <p className="text-white/70 text-xs uppercase tracking-widest mb-2 font-medium">Conference begins in</p>
           <CountdownTimer />
         </motion.div>
 

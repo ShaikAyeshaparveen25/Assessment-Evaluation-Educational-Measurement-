@@ -51,7 +51,7 @@ const benefits: BenefitItem[] = [
     img: logoMetaspectra,
     title: "Free Access to 170+ Million Metadata Records",
     subtitle: "Via MetaSpectra — an interdisciplinary knowledge ecosystem",
-    detail: "All registered participants gain complimentary access to MetaSpectra's repository of over 170 million scholarly metadata records spanning digital economy, fintech, blockchain, AI, governance, and innovation policy research.",
+    detail: "All registered participants gain complimentary access to MetaSpectra's repository of over 170 million scholarly metadata records spanning assessment design, educational measurement, psychometrics, learning analytics, equity, and evaluning analytics, equity, and evaluation policy research.",
   },
   {
     icon: Mic,
